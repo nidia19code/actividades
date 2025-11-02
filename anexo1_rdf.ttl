@@ -1,0 +1,4004 @@
+@prefix base: <http://miinstancia.local/resource/> .
+@prefix ex: <http://miinstancia.local/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+base:E001 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E001" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.575e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E002 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E002" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.874e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E003 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E003" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.897e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E004 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E004" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.759e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E005 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E005" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.952e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E006 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E006" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.121e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E007 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E007" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.566e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E008 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E008" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.052e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E009 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E009" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.077e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E010 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E010" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.978e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E011 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E011" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.424e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E012 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E012" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.992e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E013 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E013" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.018e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E014 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E014" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.739e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E015 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E015" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.942e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E016 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E016" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.09e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E017 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E017" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.99e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E018 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E018" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.649e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E019 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E019" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.343e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E020 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E020" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.226e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E021 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E021" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.237e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E022 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E022" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.727e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E023 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E023" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.421e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E024 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E024" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.579e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E025 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E025" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.176e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E026 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E026" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.657e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E027 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E027" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.703e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E028 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E028" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.83e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E029 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E029" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.03e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E030 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E030" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.849e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E031 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E031" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.535e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E032 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E032" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.021e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E033 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E033" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.681e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E034 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E034" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.142e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E035 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E035" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.724e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E036 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E036" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.465e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E037 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E037" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.765e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E038 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E038" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.903e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E039 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E039" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.244e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E040 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E040" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.631e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E041 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E041" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.068e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E042 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E042" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.392e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E043 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E043" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.518e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E044 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E044" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.055e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E045 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E045" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.078e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E046 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E046" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.235e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E047 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E047" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.629e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E048 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E048" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.604e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E049 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E049" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.157e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E050 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E050" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.089e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E051 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E051" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.075e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E052 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E052" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.104e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E053 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E053" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.796e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E054 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E054" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.07e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E055 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E055" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.088e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E056 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E056" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.786e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E057 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E057" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.56e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E058 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E058" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.142e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E059 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E059" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.643e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E060 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E060" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.197e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E061 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E061" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.708e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E062 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E062" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.236e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E063 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E063" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.348e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E064 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E064" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.754e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E065 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E065" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.289e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E066 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E066" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.124e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E067 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E067" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.247e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E068 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E068" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.569e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E069 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E069" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.926e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E070 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E070" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.774e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E071 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E071" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.733e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E072 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E072" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.755e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E073 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E073" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.977e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E074 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E074" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.102e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E075 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E075" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.083e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E076 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E076" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.248e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E077 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E077" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.004e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E078 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E078" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.436e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E079 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E079" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.921e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E080 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E080" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.816e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E081 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E081" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.188e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E082 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E082" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.743e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E083 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E083" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.679e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E084 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E084" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.145e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E085 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E085" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.933e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E086 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E086" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.214e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E087 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E087" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.142e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E088 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E088" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.978e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E089 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E089" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.746e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E090 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E090" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.546e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E091 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E091" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.866e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E092 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E092" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.257e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E093 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E093" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.064e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E094 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E094" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.626e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E095 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E095" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.052e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E096 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E096" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.116e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E097 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E097" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.735e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E098 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E098" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.046e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E099 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E099" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.017e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E100 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E100" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.657e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E101 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E101" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.107e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E102 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E102" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.168e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E103 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E103" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.325e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E104 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E104" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.316e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E105 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E105" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.587e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E106 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E106" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.719e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E107 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E107" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.155e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E108 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E108" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.154e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E109 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E109" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.155e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E110 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E110" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 4.156e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E111 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E111" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.171e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E112 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E112" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.341e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E113 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E113" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.286e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E114 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E114" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.195e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E115 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E115" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.905e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E116 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E116" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.228e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E117 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E117" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.768e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E118 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E118" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.929e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E119 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E119" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.854e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E120 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E120" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.025e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E121 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E121" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.694e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E122 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E122" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.44e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E123 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E123" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.206e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E124 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E124" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.516e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E125 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E125" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.858e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E126 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E126" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.327e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E127 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E127" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.019e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E128 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E128" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.677e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E129 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E129" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.785e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E130 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E130" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.204e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E131 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E131" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.781e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E132 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E132" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.065e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E133 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E133" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.014e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E134 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E134" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.805e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E135 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E135" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.643e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E136 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E136" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.19e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E137 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E137" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.392e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E138 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E138" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.056e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E139 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E139" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.801e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E140 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E140" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.256e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E141 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E141" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.762e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E142 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E142" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.966e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E143 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E143" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.151e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E144 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E144" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.26e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E145 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E145" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.64e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E146 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E146" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.9e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E147 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E147" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.858e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E148 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E148" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.804e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E149 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E149" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.53e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E150 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E150" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.121e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E151 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E151" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.622e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E152 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E152" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.275e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E153 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E153" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.637e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E154 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E154" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.31e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E155 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E155" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.544e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E156 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E156" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.855e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E157 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E157" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.38e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E158 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E158" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.788e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E159 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E159" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.133e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E160 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E160" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.232e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E161 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E161" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.722e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E162 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E162" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.982e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E163 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E163" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.028e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E164 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E164" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.693e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E165 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E165" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.924e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E166 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E166" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.626e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E167 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E167" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.49e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E168 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E168" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.571e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E169 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E169" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.868e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E170 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E170" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.039e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E171 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E171" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.432e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E172 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E172" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.569e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E173 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E173" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.349e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E174 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E174" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.003e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E175 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E175" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.706e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E176 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E176" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.139e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E177 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 22 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E177" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.06e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E178 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E178" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.82e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E179 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E179" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 3.021e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E180 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E180" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Administración" ;
+    ex:puntaje_saber11 2.884e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E181 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E181" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.034e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E182 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E182" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.199e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E183 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 19 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E183" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.476e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E184 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bucaramanga" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E184" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.629e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E185 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 5 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E185" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.64e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
+base:E186 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E186" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.414e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E187 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E187" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.954e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E188 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E188" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 3.176e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E189 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E189" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.084e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E190 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E190" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 2.813e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E191 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 20 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E191" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.938e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E192 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Atlántico" ;
+    ex:edad 25 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 6 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E192" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 2.852e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E193 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 17 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E193" ;
+    ex:modalidad_programa "Mixta" ;
+    ex:preferencia_area "Artes" ;
+    ex:puntaje_saber11 2.823e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E194 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Valle del Cauca" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E194" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.255e+02 ;
+    ex:ranking_nacional 10 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U003" ;
+    ex:universidad_departamento "Valle del Cauca" ;
+    ex:universidad_nombre "Universidad del Valle" ;
+    ex:universidad_tipo "Pública" .
+
+base:E195 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Barranquilla" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 1 ;
+    ex:genero "F" ;
+    ex:id_estudiante "E195" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.107e+02 ;
+    ex:ranking_nacional 30 ;
+    ex:universidad_acreditada "No" ;
+    ex:universidad_codigo "U005" ;
+    ex:universidad_departamento "Atlántico" ;
+    ex:universidad_nombre "Universidad Autónoma" ;
+    ex:universidad_tipo "Privada" .
+
+base:E196 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E196" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 2.792e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E197 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Medellín" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Antioquia" ;
+    ex:edad 23 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 3 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E197" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Salud" ;
+    ex:puntaje_saber11 3.27e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E198 a ex:Record ;
+    ex:beca_disponible "Sí" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 18 ;
+    ex:eligio_universidad "No" ;
+    ex:estrato 4 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E198" ;
+    ex:modalidad_programa "Virtual" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.092e+02 ;
+    ex:ranking_nacional 1 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U001" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad Nacional" ;
+    ex:universidad_tipo "Pública" .
+
+base:E199 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Bogotá" ;
+    ex:convenio_internacional "Sí" ;
+    ex:departamento_origen "Cundinamarca" ;
+    ex:edad 21 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E199" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ciencias Sociales" ;
+    ex:puntaje_saber11 3.244e+02 ;
+    ex:ranking_nacional 2 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U002" ;
+    ex:universidad_departamento "Cundinamarca" ;
+    ex:universidad_nombre "Universidad de los Andes" ;
+    ex:universidad_tipo "Privada" .
+
+base:E200 a ex:Record ;
+    ex:beca_disponible "No" ;
+    ex:ciudad_origen "Cali" ;
+    ex:convenio_internacional "No" ;
+    ex:departamento_origen "Santander" ;
+    ex:edad 24 ;
+    ex:eligio_universidad "Sí" ;
+    ex:estrato 2 ;
+    ex:genero "M" ;
+    ex:id_estudiante "E200" ;
+    ex:modalidad_programa "Presencial" ;
+    ex:preferencia_area "Ingeniería" ;
+    ex:puntaje_saber11 3.189e+02 ;
+    ex:ranking_nacional 5 ;
+    ex:universidad_acreditada "Sí" ;
+    ex:universidad_codigo "U004" ;
+    ex:universidad_departamento "Antioquia" ;
+    ex:universidad_nombre "Universidad de Antioquia" ;
+    ex:universidad_tipo "Pública" .
+
